@@ -9,6 +9,11 @@ Interactive desktop assistant for quickly gathering specs, features, and pricing
 
 ## Setup
 
+**Incase:**
+   ```powershell
+   Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+   ```
+
 1. **Create a virtual environment (optional but recommended)**
    ```powershell
    python -m venv .venv
